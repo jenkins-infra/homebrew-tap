@@ -1,39 +1,39 @@
-# Generated with JReleaser 1.27.0 at 2026-12-06T06:03:21.176199967Z
+# Generated with JReleaser 1.27.0 at 2026-12-13T17:26:40.630395383Z
 
 class PluginModernizer < Formula
   desc "Plugin Modernizer Tool"
   homepage "https://github.com/jenkins-infra/plugin-modernizer-tool"
-  version "3442.v207b_e0d0f29d"
+  version "3472.v74b_43525191b_"
   license "MIT"
 
   if OS.linux? && Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-    url "https://github.com/jenkins-infra/plugin-modernizer-tool/releases/download/3442.v207b_e0d0f29d/jenkins-plugin-modernizer-3442.v207b_e0d0f29d-linux-aarch_64", :using => :nounzip
-    sha256 "fb0e731baf03d8d7f51f750ebac303117575a1adcda52b9ea911ce78e299ae39"
+    url "https://github.com/jenkins-infra/plugin-modernizer-tool/releases/download/3472.v74b_43525191b_/jenkins-plugin-modernizer-3472.v74b_43525191b_-linux-aarch_64", :using => :nounzip
+    sha256 "8d241ed1a355229c6d76027f4ee158660741bffea8b89709b95ee2fb1ba05eff"
 
     def install
-      bin.install "jenkins-plugin-modernizer-3442.v207b_e0d0f29d-linux-aarch_64" => "plugin-modernizer"
+      bin.install "jenkins-plugin-modernizer-3472.v74b_43525191b_-linux-aarch_64" => "plugin-modernizer"
     end
   end
   if OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/jenkins-infra/plugin-modernizer-tool/releases/download/3442.v207b_e0d0f29d/jenkins-plugin-modernizer-3442.v207b_e0d0f29d-linux-x86_64", :using => :nounzip
-    sha256 "921c59526d6fac7f3a3d0d0f4989041bdc2b11d159c48ea6465d890c2020e115"
+    url "https://github.com/jenkins-infra/plugin-modernizer-tool/releases/download/3472.v74b_43525191b_/jenkins-plugin-modernizer-3472.v74b_43525191b_-linux-x86_64", :using => :nounzip
+    sha256 "29bd95c20b22d8c40a3b140682d94bfeb1c55c3cdb789d741be56358b2abf945"
 
     def install
-      bin.install "jenkins-plugin-modernizer-3442.v207b_e0d0f29d-linux-x86_64" => "plugin-modernizer"
+      bin.install "jenkins-plugin-modernizer-3472.v74b_43525191b_-linux-x86_64" => "plugin-modernizer"
     end
   end
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/jenkins-infra/plugin-modernizer-tool/releases/download/3442.v207b_e0d0f29d/jenkins-plugin-modernizer-3442.v207b_e0d0f29d-osx-aarch_64", :using => :nounzip
-    sha256 "cd06617d0fdd7bdb024c7d9a818340de6ae447f567d5eb86e664b1ee8c273c5e"
+    url "https://github.com/jenkins-infra/plugin-modernizer-tool/releases/download/3472.v74b_43525191b_/jenkins-plugin-modernizer-3472.v74b_43525191b_-osx-aarch_64", :using => :nounzip
+    sha256 "aafed102eda7c8a0ea5996a417205b0d0a26e22485cbb0ff3d0c314f364cdd27"
 
     def install
-      bin.install "jenkins-plugin-modernizer-3442.v207b_e0d0f29d-osx-aarch_64" => "plugin-modernizer"
+      bin.install "jenkins-plugin-modernizer-3472.v74b_43525191b_-osx-aarch_64" => "plugin-modernizer"
     end
   end
 
 
   test do
     output = shell_output("#{bin}/plugin-modernizer --version")
-    assert_match "3442.v207b_e0d0f29d", output
+    assert_match "3472.v74b_43525191b_", output
   end
 end
