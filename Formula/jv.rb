@@ -5,20 +5,20 @@
 class Jv < Formula
   desc "Determine a Jenkins Version"
   homepage "https://github.com/jenkins-infra/jenkins-version"
-  version "0.12.0"
+  version "0.12.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/jenkins-infra/jenkins-version/releases/download/0.12.0/jenkins-version-darwin-amd64.tar.gz"
-      sha256 "b9fb9e78a4c71ffcf111c88e81d9589144e9f2d9f1a7ade3b7299c5567f4454d"
+      url "https://github.com/jenkins-infra/jenkins-version/releases/download/0.12.1/jenkins-version-darwin-amd64.tar.gz"
+      sha256 "799648eaeb61bfa22ba7a043fb6f6f5aef681e9a7e6399c3dd8613c5574e3b67"
 
       define_method(:install) do
         bin.install "jv"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/jenkins-infra/jenkins-version/releases/download/0.12.0/jenkins-version-darwin-arm64.tar.gz"
-      sha256 "304547712bb375d4bc8779f4b0e583a85de51fcf31bf6c94c3c7a2a92e175cd8"
+      url "https://github.com/jenkins-infra/jenkins-version/releases/download/0.12.1/jenkins-version-darwin-arm64.tar.gz"
+      sha256 "8c4692f74150125faae0dfcdd9a1e55fed8e4556567b7be08ac1b659b0ab00fd"
 
       define_method(:install) do
         bin.install "jv"
@@ -28,15 +28,15 @@ class Jv < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/jenkins-infra/jenkins-version/releases/download/0.12.0/jenkins-version-linux-amd64.tar.gz"
-      sha256 "fe6bf060d2fb96a04a625cbf1a9ce8b16918140cf37593c0917334fff8826034"
+      url "https://github.com/jenkins-infra/jenkins-version/releases/download/0.12.1/jenkins-version-linux-amd64.tar.gz"
+      sha256 "2f79b0da6e2ffdb501962272a1911a5ca318ac23ea5a66821cba00f810f25afb"
       define_method(:install) do
         bin.install "jv"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/jenkins-infra/jenkins-version/releases/download/0.12.0/jenkins-version-linux-arm64.tar.gz"
-      sha256 "ba228c7ab96bd9259faedf369397487930d44856ad07be28f176452f414d5b6d"
+      url "https://github.com/jenkins-infra/jenkins-version/releases/download/0.12.1/jenkins-version-linux-arm64.tar.gz"
+      sha256 "4691d711ede75ce7664a945a3b9ced2003fc775dabc616b872a9443289b11bae"
       define_method(:install) do
         bin.install "jv"
       end
